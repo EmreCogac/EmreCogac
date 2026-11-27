@@ -43,7 +43,8 @@ I'm a computer engineer and **AI software developer** at Metalore AI, based in T
 ## 📌 Selected projects
 
 - [**Rstp-to-hls-stream-go**](https://github.com/EmreCogac/Rstp-to-hls-stream-go): RTSP camera streams to HLS, written in Go.
-- [**go-api-scaffold**](https://github.com/EmreCogac/go-api-scaffold) and [**HatiKaGo**](https://github.com/EmreCogac/HatiKaGo): starting points for Go REST backends.
+- [**go-api-scaffold**](https://github.com/EmreCogac/go-api-scaffold): a Claude skill that scaffolds secure-by-default Go REST APIs and reviews existing ones against a security checklist.
+- [**HatiKaGo**](https://github.com/EmreCogac/HatiKaGo): a Go backend API template (clean architecture, multi-tenancy, JWT) inspired by the ABP Framework.
 - [**fyne-PowerClick**](https://github.com/EmreCogac/fyne-PowerClick), [**powerclick-WinApp**](https://github.com/EmreCogac/powerclick-WinApp) and [**PowerClickAPP-MVVM**](https://github.com/EmreCogac/PowerClickAPP-MVVM): desktop and mobile clients (Go and Kotlin).
 - [**crawler_and_Scraping_in_py**](https://github.com/EmreCogac/crawler_and_Scraping_in_py): web crawling and scraping in Python.
 
